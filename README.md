@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">🧑🏻‍💻 Desenvolvimento de aplicações Web<br>📚 Estudando Vue, Nuxt.js, React, React Native e Supabase</p>
+<p align="left">🧑🏻‍💻 Desenvolvimento de aplicações Web<br>📚 Estudando Vue, Nuxt.js, React, React Native</p>
 
 <br><br><br>
 
